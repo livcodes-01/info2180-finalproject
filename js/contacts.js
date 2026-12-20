@@ -3,7 +3,7 @@
 // DOLPHIN CRM - CONTACT MANAGEMENT
 // ======================================
 
-document.addEventListener("DOMContentLoaded", function () {
+function initContactsPage() {
 
     // ==================================
     // DASHBOARD: RETRIEVE CONTACTS
@@ -283,4 +283,5 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 
-});
+}
+document.addEventListener("DOMContentLoaded", initContactsPage);

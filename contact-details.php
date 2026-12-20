@@ -27,7 +27,7 @@ if (!$contactID) {
 <body>
 
 <header class="navbar">
-    <h2>Dolphin CRM</h2>
+    <h2>&#128044; Dolphin CRM</h2>
 </header>
 
 <div class="layout">
@@ -86,6 +86,6 @@ if (!$contactID) {
 
 <script src="notes/notes.js"></script>
 <script src="js/contact-details.js"></script>
-
+<script src="js/app.js"></script>
 </body>
 </html>

@@ -67,5 +67,6 @@ requireAdmin();   // Only Admins can open this page.
     </div>
 
     <script src="js/users.js"></script>
+    <script src="js/app.js"></script>
 </body>
 </html>

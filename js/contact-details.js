@@ -1,6 +1,6 @@
 // js/contact-details.js
 // Fills in the contact details page with AJAX (fetch), and handles the
-document.addEventListener('DOMContentLoaded', function () {
+function initContactDetailsPage() {
     const page = document.getElementById('contact-page');
     const contactID = Number(page.dataset.contactId);
 
@@ -106,4 +106,6 @@ document.addEventListener('DOMContentLoaded', function () {
         messageEl.className = 'message ' + (isError ? 'error' : 'success');
         messageEl.hidden = false;
     }
-});
+}
+
+document.addEventListener('DOMContentLoaded', initContactDetailsPage);
