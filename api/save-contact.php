@@ -185,6 +185,20 @@ try {
         exit;
     }
 
+    // Check whether the contact email is already used.
+
+    $emailCheck = $pdo->prepare("SELECT id FROM contacts WHERE email = ?");
+    $emailCheck->execute([$email]);
+
+    if ($emailCheck->fetch()) {
+        http_response_code(422);
+        echo json_encode([
+            "success" => false,
+            "message" => "A contact with that email already exists."
+        ]);
+        exit;
+    }
+    
     // Insert contact.
 
     $sql = "
