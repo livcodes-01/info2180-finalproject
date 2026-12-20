@@ -18,7 +18,7 @@ requireAdmin();   // Only Admins can view the list of users.
     <div class="layout">
         <nav class="sidebar">
             <a href="dashboard.php">Home</a>
-            <a href="new_contact.php">New Contact</a>
+            <a href="add-contact.php">New Contact</a>
             <a href="users.php">Users</a>
             <a href="logout.php">Logout</a>
         </nav>
