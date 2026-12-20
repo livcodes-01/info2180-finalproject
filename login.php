@@ -37,5 +37,6 @@ if (isLoggedIn()) {
     </main>
 
     <script src="js/users.js"></script>
+    <script src="js/app.js"></script>
 </body>
 </html>

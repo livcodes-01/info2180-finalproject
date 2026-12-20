@@ -20,7 +20,7 @@ if (!isset($_SESSION['user_id'])) {
 <body>
 
 <header class="navbar">
-    <h2>Dolphin CRM</h2>
+    <h2>&#128044; Dolphin CRM</h2>
 </header>
 
 <div class="layout">
@@ -89,6 +89,6 @@ if (!isset($_SESSION['user_id'])) {
 </div>
 
 <script src="js/contacts.js"></script>
-
+<script src="js/app.js"></script>
 </body>
 </html>

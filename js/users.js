@@ -4,11 +4,13 @@
  * Each part only runs if its form/table is on the current page.
  */
 
-document.addEventListener('DOMContentLoaded', function () {
+function initUsersPage() {
     initLogin();
     initAddUser();
     initUsersList();
-});
+}
+
+document.addEventListener('DOMContentLoaded', initUsersPage);
 
 /* ---------- Login ---------- */
 function initLogin() {
@@ -38,7 +40,12 @@ function initLogin() {
             const result = await response.json();
 
             if (result.success) {
-                window.location.href = result.redirect;
+            // Load the dashboard without a refresh (js/app.js), or normally if app.js is missing.
+                if (typeof navigateTo === 'function') {
+                    navigateTo(result.redirect);
+                } else {
+                    window.location.href = result.redirect;
+                }
             } else {
                 showMessage(message, result.message, false);
             }

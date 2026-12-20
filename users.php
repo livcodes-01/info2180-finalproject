@@ -48,5 +48,6 @@ requireAdmin();   // Only Admins can view the list of users.
     </div>
 
     <script src="js/users.js"></script>
+    <script src="js/app.js"></script>
 </body>
 </html>
