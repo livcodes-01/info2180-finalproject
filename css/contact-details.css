@@ -1,0 +1,89 @@
+/* css/contact-details.css
+   Styles for the contact details page (Figure 6 in the brief).
+   Works alongside css/styles.css (Part 3) and notes/notes.css (Part 4). */
+
+.contact-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.contact-heading h1 {
+    font-size: 26px;
+    margin-bottom: 6px;
+}
+
+.contact-meta {
+    font-size: 13px;
+    color: #6b7280;
+    margin-bottom: 2px;
+}
+
+.contact-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.action-btn {
+    border: none;
+    border-radius: 5px;
+    padding: 10px 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.assign-btn {
+    background-color: #4ade80;   /* green, like the wireframe */
+    color: #14532d;
+}
+
+.assign-btn:hover:not(:disabled) {
+    background-color: #22c55e;
+}
+
+.switch-btn {
+    background-color: #facc15;   /* yellow, like the wireframe */
+    color: #713f12;
+}
+
+.switch-btn:hover:not(:disabled) {
+    background-color: #eab308;
+}
+
+/* The white details box: two columns, like the wireframe */
+.contact-card {
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    padding: 20px 25px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.contact-field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.field-label {
+    font-size: 13px;
+    color: #6b7280;
+}
+
+/* styles.css gives every <form> a white box with margin and padding.
+   The notes form has its own look, so undo that here. */
+.notes-form {
+    margin-top: 0;
+    border-radius: 0;
+}
+
+@media (max-width: 650px) {
+    .contact-card {
+        grid-template-columns: 1fr;
+    }
+}
